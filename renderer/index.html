@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wave Player</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <div class="bg-album" id="bgAlbum" aria-hidden="true"></div>
+    <div class="inner">
+      <div class="titlebar">
+        <button type="button" class="win-compact" id="compactToggle" title="Modo compacto" aria-pressed="false" aria-label="Alternar modo compacto">▼</button>
+        <div class="ttl">~ ~ WAVE·FORMS ~ ~</div>
+        <button type="button" class="win-close" id="closeWin" title="Fechar" aria-label="Fechar janela">×</button>
+      </div>
+
+      <canvas id="vizC"></canvas>
+
+      <div class="tinfo">
+        <div class="tname" id="tn">— sem faixa —</div>
+        <div class="tartist" id="ta">pasta Música</div>
+      </div>
+
+      <div class="prog-z">
+        <div class="trow"><span id="tc">0:00</span><span id="tt">0:00</span></div>
+        <input type="range" id="pb" min="0" max="1000" value="0" />
+      </div>
+
+      <div class="ctrls">
+        <button type="button" class="cb" id="prevB">&#9198;</button>
+        <button type="button" class="cb" id="pb2">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z" />
+          </svg>
+          
+        </button>
+        <button type="button" class="cb" id="nextB">&#9197;</button>
+      </div>
+
+      <div class="vrow">
+        <span class="vlbl">VOL</span>
+        <input type="range" id="vs" min="0" max="100" value="80" step="1" />
+        <span class="vlbl" id="vn" style="text-align:right;color:#555">80</span>
+      </div>
+
+      <div class="modes">
+        <button type="button" class="mb on" id="m0">CLÁSSICA</button>
+        <button type="button" class="mb" id="m1">ESPELHO</button>
+        <button type="button" class="mb" id="m2">PREENCHIDA</button>
+        <button type="button" class="mb" id="m3">NEON DRIP</button>
+        <button type="button" class="mb" id="m4">LAÇO</button>
+        <button type="button" class="mb" id="m5">RETICULADA</button>
+        <button type="button" class="mb" id="m6">DUPLA ÓRBITA</button>
+        <button type="button" class="mb" id="m7">SISMO</button>
+      </div>
+
+      <div class="plHost">
+        <div class="pl" id="pl"></div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>

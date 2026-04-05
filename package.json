@@ -1,0 +1,33 @@
+{
+  "name": "player",
+  "version": "1.0.0",
+  "main": "main.cjs",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "env -u ELECTRON_RUN_AS_NODE electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {},
+  "build": {
+    "appId": "com.caw.waveplayer",
+    "productName": "Wave Player",
+    "icon": "icone.png",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*"
+    ],
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Audio"
+    }
+  },
+  "devDependencies": {
+    "electron": "^41.1.1",
+    "electron-builder": "^26.8.1"
+  }
+}
